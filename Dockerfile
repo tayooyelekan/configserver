@@ -1,3 +1,4 @@
+
 # Start with a base image containing Java 17 runtime
 FROM eclipse-temurin:17-jre
 
